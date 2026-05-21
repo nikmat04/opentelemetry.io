@@ -6075,6 +6075,10 @@
     "StatusCode": 206,
     "LastSeen": "2026-05-03T10:00:19.988707605Z"
   },
+  "https://github.com/inge4pres": {
+    "StatusCode": 206,
+    "LastSeen": "2026-05-21T05:09:39.808682171Z"
+  },
   "https://github.com/instana/": {
     "StatusCode": 206,
     "LastSeen": "2026-05-12T10:33:43.876702674Z"
@@ -6486,6 +6490,10 @@
   "https://github.com/kloudmate/km-agent/blob/master/README.md": {
     "StatusCode": 206,
     "LastSeen": "2026-05-02T09:55:22.794365982Z"
+  },
+  "https://github.com/kmos": {
+    "StatusCode": 206,
+    "LastSeen": "2026-05-21T05:09:45.463902289Z"
   },
   "https://github.com/knative": {
     "StatusCode": 206,
@@ -24342,10 +24350,6 @@
   "https://www.npmjs.com/package/@opentelemetry/shim-opentracing": {
     "StatusCode": 206,
     "LastSeen": "2026-04-30T10:30:37.394Z"
-  },
-  "https://www.npmjs.com/package/react-telemetry-open": {
-    "StatusCode": 403,
-    "LastSeen": "2026-05-15T09:20:57.502544367Z"
   },
   "https://www.npmjs.com/search?q=%40cspell%2Fdict": {
     "StatusCode": 200,
